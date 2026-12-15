@@ -1,0 +1,14 @@
+# 生成产物与临时文件
+infographic/
+.temp/
+*.png
+*.jpg
+*.jpeg
+*_files/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
