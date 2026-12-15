@@ -1,14 +1,3 @@
----
-AIGC:
-  ContentProducer: '001191110102MAD55U9H0F10002'
-  ContentPropagator: '001191110102MAD55U9H0F10002'
-  Label: '1'
-  ProduceID: '25f01ba0-1acb-4c8e-bdf0-8bc03933e0f0'
-  PropagateID: '25f01ba0-1acb-4c8e-bdf0-8bc03933e0f0'
-  ReservedCode1: 'dd71eceb-c0b5-484c-981d-df1510bd7efb'
-  ReservedCode2: 'dd71eceb-c0b5-484c-981d-df1510bd7efb'
----
-
 # html-infographic · HTML 制图大法
 
 **用 HTML/CSS 画信息图，让无头浏览器把文字排版好，再截图导出像素级 PNG。**
